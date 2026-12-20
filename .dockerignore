@@ -1,0 +1,14 @@
+web/node_modules
+web/dist
+server/.venv
+server/.pytest_cache
+server/.env
+server/**/__pycache__
+server/logs
+server/tests
+server/scripts
+docs
+.git
+*.log
+.env
+mail.env

@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+*.tmp
+# Web 端前后端的本地产物
+web/node_modules/
+web/dist/
+server/.venv/
+server/.env
+server/logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+mail.env

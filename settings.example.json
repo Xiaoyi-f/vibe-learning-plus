@@ -1,0 +1,14 @@
+{
+  "_说明": "把这个文件复制到数据目录，改名 settings.json。Windows 上是 C:\\Users\\你的用户名\\.vibe-learning\\settings.json。下面 ai 段填你的中转站（OpenAI 规范接口）；不填就没法回答。thinking 默认 false 不让模型长篇推理，写 true 才放开。",
+  "ai": {
+    "baseUrl": "https://api.huyon.cn/v1",
+    "apiKey": "sk-把这里换成你的key",
+    "model": "把这里换成 /v1/models 里列出的模型名",
+    "tools": true,
+    "timeoutMs": 600000,
+    "temperature": 0.3,
+    "maxTokens": 0,
+    "stripThink": true,
+    "thinking": false
+  }
+}

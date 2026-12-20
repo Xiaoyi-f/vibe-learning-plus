@@ -1,0 +1,17 @@
+# 后端依赖清单 安装用 uv pip install -r requirements.txt
+fastapi[standard]==0.118.0  # Web 框架与静态文件支持 自带 uvicorn
+pydantic==2.11.7  # 入参出参校验 与 fastapi 同代
+python-dotenv==1.1.1  # 只从 .env 读配置 代码里不留密钥
+requests==2.32.5  # 联网查资料工具 与爬虫白名单一致
+beautifulsoup4==4.13.4  # 网页转文字与搜索结果解析 用 html.parser 不用 lxml
+langchain==1.0.2  # 模型初始化与消息类型
+langchain-core==1.0.2  # 工具定义与消息基类
+langchain-openai==1.0.1  # OpenAI 规范接口 兼容中转站与 Ollama /v1
+langgraph==1.0.3  # 图编排 工具循环
+openai==2.5.0  # 异常类型映射 随 langchain-openai 传递依赖
+pytest==8.4.2  # 单测
+httpx==0.28.1  # TestClient 依赖
+SQLAlchemy[asyncio]==2.0.46  # MySQL 连接池与事务
+aiomysql==0.3.2  # MySQL 异步驱动
+PyMySQL[rsa]==1.1.2  # MySQL 8 默认口令认证所需的驱动支持
+pwdlib[argon2]==0.3.0  # 密码哈希与校验
